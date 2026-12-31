@@ -113,15 +113,15 @@ test("a spoken stop works in every language of the phrasebook, and only alone", 
   }
 });
 
-test("a spoken stop can be polite, addressed to Opensky or said twice", () => {
+test("a spoken stop can be polite, addressed to Lookscreen or said twice", () => {
   for (const text of [
     // As Whisper writes them.
     "Stop! Please",
     "Stop, please.",
     "Please stop",
     "Please, stop listening.",
-    "Hey open sky, stop",
-    "Hey Opensky. Stop!",
+    "Hey lookscreen, stop",
+    "Hey Lookscreen. Stop!",
     "Could you stop listening",
     "Can you please stop?",
     "Stop, stop, stop!",
@@ -137,10 +137,10 @@ test("a spoken stop can be polite, addressed to Opensky or said twice", () => {
     "Please stop the video",
     "Could you stop the music?",
     "Don’t stop, please",
-    "Hey Opensky, don't stop",
+    "Hey Lookscreen, don't stop",
     "Stop, then stop the video",
     "Stop stopping",
-    "Opensky, please",
+    "Lookscreen, please",
     "please",
     "",
     // Never slow, whatever a long recording turns into.
@@ -278,14 +278,14 @@ test("README animations and play previews link to their own players", () => {
     const page = readFileSync(join(root, file), "utf8");
     assert.match(
       page,
-      /href="https:\/\/saadkamal\.github\.io\/opensky\/#demo"><img src="(?:docs|\.\.)\/demo\/opensky\.gif"/,
+      /href="https:\/\/lokeshlook\.github\.io\/lookscreen\/#demo"><img src="(?:docs|\.\.)\/demo\/lookscreen\.gif"/,
       file,
     );
     for (const [demo, anchor] of [
       ["shopping", "demo"],
       ["stargazing", "stargazing"],
     ]) {
-      const link = `/demo/${demo}-preview.jpg)](https://saadkamal.github.io/opensky/#${anchor})`;
+      const link = `/demo/${demo}-preview.jpg)](https://lokeshlook.github.io/lookscreen/#${anchor})`;
       assert.ok(page.includes(link), file + " → " + demo);
     }
   }
@@ -295,7 +295,7 @@ test("translated READMEs keep installation, provider and support details current
   const downloads = (page) =>
     new Set(
       page.match(
-        /https:\/\/github\.com\/saadkamal\/opensky\/releases\/download\/[^)\s"]+/g,
+        /https:\/\/github\.com\/lokeshlook\/lookscreen\/releases\/download\/[^)\s"]+/g,
       ),
     );
   const expected = downloads(
@@ -334,7 +334,7 @@ test("translated READMEs keep installation, provider and support details current
       "Settings → Preferences",
       "Skip for now",
       "Check for Updates",
-      "Show Opensky",
+      "Show Lookscreen",
       "**Refresh**",
       "Listen automatically",
     ])
@@ -350,19 +350,19 @@ test("translated READMEs keep installation, provider and support details current
   }
 });
 
-test("Opensky's own settings have a name, and the computer's keep theirs", () => {
+test("Lookscreen's own settings have a name, and the computer's keep theirs", () => {
   for (const text of [
-    "Opensky settings",
-    "Open Sky settings.",
-    "Open Opensky’s settings",
-    "Hey Opensky, settings",
-    "Show Open Sky Settings!",
-    "Open-Spy settings",
+    "Lookscreen settings",
+    "Lookscreen settings.",
+    "Open Lookscreen’s settings",
+    "Hey Lookscreen, settings",
+    "Show Lookscreen Settings!",
+    "Look-Screen settings",
     "Open your settings.",
     "Show me your settings",
-    "오픈스카이 설정 열어 줘",
-    "打开Opensky设置。",
-    "Opensky 設定",
+    "룩스크린 설정 열어 줘",
+    "打开Lookscreen设置。",
+    "Lookscreen 設定",
   ])
     assert(settingsCommand(text), text);
   for (const text of [
@@ -370,8 +370,8 @@ test("Opensky's own settings have a name, and the computer's keep theirs", () =>
     "Open the sky settings page in Chrome",
     "Open your settings in Chrome",
     "Your settings",
-    "Opensky settings are confusing",
-    "What are the Opensky settings?",
+    "Lookscreen settings are confusing",
+    "What are the Lookscreen settings?",
     "설정 열어 줘",
     "",
   ])

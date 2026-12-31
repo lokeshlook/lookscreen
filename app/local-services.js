@@ -14,14 +14,14 @@ const ports = { studio: 8080, whisper: 8178, minicpm: 9060, ollama: 11434 };
 function endpoint(name, env = process.env) {
   if (!Object.hasOwn(ports, name)) throw Error("Unknown local service.");
   const port =
-    env["OPENSKY_" + name.toUpperCase() + "_PORT"] || String(ports[name]);
+    env["LOOKSCREEN_" + name.toUpperCase() + "_PORT"] || String(ports[name]);
   if (!/^[1-9]\d{0,4}$/.test(port) || Number(port) > 65535)
     throw Error("Invalid local port for " + name + ".");
   return "http://127.0.0.1:" + port;
 }
-// The speech server packaged with Opensky. Without it, people run their own.
+// The speech server packaged with Lookscreen. Without it, people run their own.
 let packaged = null,
-  // Whether somebody set up Opensky when their download had none.
+  // Whether somebody set up Lookscreen when their download had none.
   earlier = null;
 function usePackagedWhisper(server, before) {
   packaged = server;
@@ -131,11 +131,11 @@ async function ready(name, request = fetch, signal) {
     // Never look for another speech server when this installation is damaged.
     if (packaged.incomplete)
       throw new WhisperUnavailable(
-        "Part of Opensky’s voice is missing. Install Opensky again to use it. You can still type.",
+        "Part of Lookscreen’s voice is missing. Install Lookscreen again to use it. You can still type.",
       );
     const url = await packaged.start().catch(() => {
       throw new WhisperUnavailable(
-        "Voice couldn’t start. Try again, or reopen Opensky. You can still type.",
+        "Voice couldn’t start. Try again, or reopen Lookscreen. You can still type.",
       );
     });
     signal?.throwIfAborted();
@@ -260,7 +260,7 @@ const vocabulary = {
 // For a single word a shorter list is less likely to take over.
 const names = [
   ...["Chrome", "Gmail", "Google Docs", "Excel", "Slack", "GitHub", "Figma"],
-  ...["Notion", "YouTube", "Spotify", "Opensky", "browser", "tab", "window"],
+  ...["Notion", "YouTube", "Spotify", "Lookscreen", "browser", "tab", "window"],
   ...["folder", "desktop", "spreadsheet", "document", "calendar", "settings"],
   ...["button", "workflow", "Command", "Shift", "Option", "Control"],
   ...["keyboard shortcuts", "selected text", "address bar", "clipboard"],
@@ -454,7 +454,7 @@ function likeliest(odds) {
     }
   return best;
 }
-// Words that Opensky carries out by itself: Stop, a built-in command or a
+// Words that Lookscreen carries out by itself: Stop, a built-in command or a
 // numbered button. They need no second reading.
 function builtIn(text, language) {
   return (
@@ -833,10 +833,10 @@ async function transcribe(wav, request, signal, language, tr, clip) {
   return text;
 }
 // Reads the first two seconds of what somebody says, only to find out if it's
-// “Hey Opensky”. Returns the words after it, or undefined for anything else.
+// “Hey Lookscreen”. Returns the words after it, or undefined for anything else.
 // The text goes nowhere. Without a list of names Whisper writes what it hears.
-// With “Hey Opensky” in mind it understands the phrase in a noisy room, but also
-// hears it in “Hey, open Skype”, so that only settles what was close already.
+// With “Hey Lookscreen” in mind it understands the phrase in a noisy room, but also
+// hears it in “Hey, look scene”, so that only settles what was close already.
 async function heardName(wav, request, signal) {
   if (!packaged) return;
   const audio = Buffer.from(wav.split(",")[1], "base64");
@@ -872,7 +872,7 @@ async function heardName(wav, request, signal) {
   const text = await read();
   const words = afterName(text);
   if (words !== undefined || !almostName(text)) return words;
-  return afterName(await read("Hey Opensky."));
+  return afterName(await read("Hey Lookscreen."));
 }
 module.exports = {
   WhisperUnavailable,

@@ -22,14 +22,14 @@ const profile = process.argv[2];
 const mac = process.platform === "darwin";
 const windows = process.platform === "win32";
 const linux = process.platform === "linux";
-app.setPath("userData", path.join(profile, "opensky"));
+app.setPath("userData", path.join(profile, "lookscreen"));
 fs.mkdirSync(app.getPath("userData"), { recursive: true });
 app.getPreferredSystemLanguages = () => ["en-US"];
 // The switch for the real microphone is off on a hosted Windows machine.
 if (windows) systemPreferences.getMediaAccessStatus = () => "granted";
-env.OPENSKY_CUSTOM_API_KEY = "synthetic";
-env.OPENSKY_CUSTOM_BASE_URL = "https://gateway.example.com/v1/";
-env.OPENSKY_WHISPER_PORT = "8178";
+env.LOOKSCREEN_CUSTOM_API_KEY = "synthetic";
+env.LOOKSCREEN_CUSTOM_BASE_URL = "https://gateway.example.com/v1/";
+env.LOOKSCREEN_WHISPER_PORT = "8178";
 fs.writeFileSync(
   path.join(app.getPath("userData"), "preferences.json"),
   JSON.stringify({
@@ -333,7 +333,7 @@ async function verify() {
     await wait(400);
     bar.hide();
     await wait(200);
-    app.emit("second-instance", {}, ["opensky"], profile, {
+    app.emit("second-instance", {}, ["lookscreen"], profile, {
       waylandOnly: false,
     });
     await until(
@@ -426,7 +426,7 @@ async function verify() {
       tell("clicked");
       await thinking();
       const first = asked;
-      await until(() => answer?.clicked, "Opensky's click");
+      await until(() => answer?.clicked, "Lookscreen's click");
       answer = undefined;
       await wait(80);
       xdotool("key", "Tab");
@@ -459,7 +459,7 @@ async function verify() {
       );
       await wait(400);
       bar.hide();
-      app.emit("second-instance", {}, ["opensky"], profile, {
+      app.emit("second-instance", {}, ["lookscreen"], profile, {
         waylandOnly: false,
       });
       await until(() => bar.isVisible(), "the bar again");
@@ -567,7 +567,7 @@ async function verify() {
       await listen();
       await speak();
     });
-    // On Linux, only its own click tells Opensky where the text goes, and Enter
+    // On Linux, only its own click tells Lookscreen where the text goes, and Enter
     // after it.
     const box = clickAt(editor, main);
     delete box[0].text;
@@ -581,7 +581,7 @@ async function verify() {
         await speak();
       });
     if (linux) {
-      // They press it once Opensky has looked at its click, during these two
+      // They press it once Lookscreen has looked at its click, during these two
       // seconds.
       const pauses = Array(5).fill({ action: "wait", effect: "none" });
       steps = [...box, ...pauses, text];
@@ -595,7 +595,7 @@ async function verify() {
         const there = `x:${x} y:${y} `;
         await until(
           () => xdotool("getmouselocation").startsWith(there),
-          "Opensky's click",
+          "Lookscreen's click",
         );
         await wait(1700);
         xdotool("key", "Tab");
@@ -635,7 +635,7 @@ async function verify() {
       await person.click(editor);
       await wait(300);
       bar.hide();
-      app.emit("second-instance", {}, ["opensky"], profile, {
+      app.emit("second-instance", {}, ["lookscreen"], profile, {
         waylandOnly: false,
       });
       await until(() => bar.isVisible(), "the bar again");

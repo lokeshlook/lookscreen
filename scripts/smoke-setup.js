@@ -33,8 +33,8 @@ module.exports = async function checkSetup({
   );
   await title("Your computer, by voice");
   assert(await run("document.body.scrollWidth <= innerWidth"));
-  // Opening Opensky again leads back here, not to a bar that can't do much.
-  app.emit("second-instance", {}, ["opensky"], "", { waylandOnly: false });
+  // Opening Lookscreen again leads back here, not to a bar that can't do much.
+  app.emit("second-instance", {}, ["lookscreen"], "", { waylandOnly: false });
   assert(win.isVisible() && !bar.isVisible());
 
   // Only setup's own page can move it, start listening or draw the guide.
@@ -75,7 +75,7 @@ module.exports = async function checkSetup({
     }
   } else {
     await next();
-    await title("Let Opensky hear you");
+    await title("Let Lookscreen hear you");
     // A Mac asks and hears “no”. On Windows the switch was off all along.
     if (mac) access.refuse = true;
     else access.microphone = "denied";
@@ -278,7 +278,7 @@ module.exports = async function checkSetup({
     screen.getDisplayMatching = match;
   }
   await run('go("ready")');
-  await title("Opensky is ready");
+  await title("Lookscreen is ready");
   await until(() => !find("coach"), "the practice panel to close");
   await until(
     () => ask('!input.hasAttribute("aria-description")'),

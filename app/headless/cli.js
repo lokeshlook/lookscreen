@@ -26,10 +26,10 @@ const providers = {
     Client: () => require("../vercel").Vercel,
   },
   custom: {
-    env: "OPENSKY_CUSTOM_BASE_URL",
-    key: "OPENSKY_CUSTOM_API_KEY",
+    env: "LOOKSCREEN_CUSTOM_BASE_URL",
+    key: "LOOKSCREEN_CUSTOM_API_KEY",
     Client: () => require("../vercel").CustomGateway,
-    options: (env) => ({ baseUrl: env.OPENSKY_CUSTOM_BASE_URL }),
+    options: (env) => ({ baseUrl: env.LOOKSCREEN_CUSTOM_BASE_URL }),
   },
   ollama: { Client: () => require("../local-vision") },
   chatgpt: { Client: () => require("../codex").Subscription },
@@ -38,7 +38,7 @@ const providers = {
 const usageError = (message) => Object.assign(Error(message), { exit: 2 });
 
 function usage(table = providers) {
-  return `Usage: opensky-cli [--provider <id>] [--model <id>] [--json] [--slow] [request…]
+  return `Usage: lookscreen-cli [--provider <id>] [--model <id>] [--json] [--slow] [request…]
 
 Runs one request, or reads one request per line from stdin.
 Progress goes to stderr and answers to stdout.
@@ -432,7 +432,7 @@ async function main({
   try {
     options = parse(argv);
   } catch (e) {
-    stderr.write(e.message + "\nRun opensky-cli --help for usage.\n");
+    stderr.write(e.message + "\nRun lookscreen-cli --help for usage.\n");
     return 2;
   }
   if (options.help) {

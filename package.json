@@ -1,16 +1,16 @@
 {
-  "name": "opensky",
-  "productName": "Opensky",
+  "name": "lookscreen",
+  "productName": "Lookscreen",
   "version": "0.9.22",
   "private": true,
   "description": "Control your desktop by voice or text",
-  "author": "Saad Kamal and Opensky contributors",
+  "author": "lokeshlook and Lookscreen contributors",
   "main": "app/main.js",
   "scripts": {
     "start": "node scripts/start.js",
-    "cli": "node bin/opensky-cli.js",
+    "cli": "node bin/lookscreen-cli.js",
     "test": "node --test",
-    "pack": "npm run servers && electron-builder --dir --config.appId=app.opensky.desktop.dev --config.mac.extendInfo.CFBundleDisplayName=\"Opensky Dev\"",
+    "pack": "npm run servers && electron-builder --dir --config.appId=app.lookscreen.desktop.dev --config.mac.extendInfo.CFBundleDisplayName=\"Lookscreen Dev\"",
     "dist": "npm run servers && electron-builder",
     "servers": "node scripts/whisper.js && node scripts/llama.js && node scripts/windows-helper.js",
     "servers:arm64": "node scripts/whisper.js --arm64 && node scripts/llama.js --arm64",
@@ -27,7 +27,7 @@
     "design": "node scripts/design.js",
     "design:screens": "node scripts/start.js scripts/design-screens.js",
     "audit:deps": "node scripts/check-dependencies.js && npm audit --include=dev --include=optional --include=peer --audit-level=moderate && npm audit signatures",
-    "dist:linux": "npm run whisper && electron-builder --linux AppImage --x64 --publish never --config.appImage.artifactName='Opensky-${version}-linux-x64.${ext}' && electron-builder --linux tar.gz --x64 --publish never",
+    "dist:linux": "npm run whisper && electron-builder --linux AppImage --x64 --publish never --config.appImage.artifactName='Lookscreen-${version}-linux-x64.${ext}' && electron-builder --linux tar.gz --x64 --publish never",
     "test:chatgpt": "node scripts/start.js scripts/check-chatgpt.js",
     "test:gnome": "node scripts/start.js scripts/check-gnome.js",
     "test:gemini": "node scripts/check-gemini.js",
@@ -44,7 +44,7 @@
     "costs": "node scripts/costs.js"
   },
   "build": {
-    "appId": "app.opensky.desktop",
+    "appId": "app.lookscreen.desktop",
     "files": [
       "app/**",
       "assets/**",
@@ -53,7 +53,7 @@
     "npmRebuild": false,
     "publish": {
       "provider": "generic",
-      "url": "https://github.com/saadkamal/opensky/releases/latest/download/",
+      "url": "https://github.com/lokeshlook/lookscreen/releases/latest/download/",
       "publisherName": [
         "Monstar Lab Pte Ltd"
       ]
@@ -89,7 +89,7 @@
         "\\.(pak|bin|dat|car|asar|icns)$"
       ],
       "extendInfo": {
-        "NSMicrophoneUsageDescription": "Opensky listens while voice control is active."
+        "NSMicrophoneUsageDescription": "Lookscreen listens while voice control is active."
       },
       "files": [
         "app/**",
@@ -125,7 +125,7 @@
           "from": "vendor/controls/win-${arch}",
           "to": "controls",
           "filter": [
-            "opensky-controls.exe"
+            "lookscreen-controls.exe"
           ]
         }
       ],
@@ -161,7 +161,7 @@
         "tar.gz"
       ],
       "category": "Utility",
-      "executableName": "opensky",
+      "executableName": "lookscreen",
       "files": [
         "app/**",
         "assets/**",
@@ -170,7 +170,7 @@
         "!node_modules/@koromix/**"
       ],
       "extraResources": [
-        "packaging/omarchy/opensky.lua",
+        "packaging/omarchy/lookscreen.lua",
         "assets/icon.png",
         {
           "from": "vendor/whisper/linux-${arch}",
@@ -184,7 +184,7 @@
         }
       ]
     },
-    "artifactName": "Opensky-${version}-${os}-${arch}.${ext}",
+    "artifactName": "Lookscreen-${version}-${os}-${arch}.${ext}",
     "extraResources": [
       "LICENSE"
     ],
@@ -196,7 +196,7 @@
       "oneClick": true,
       "perMachine": false,
       "packElevateHelper": false,
-      "artifactName": "Opensky-${version}-win-${arch}-Setup.exe"
+      "artifactName": "Lookscreen-${version}-win-${arch}-Setup.exe"
     }
   },
   "devDependencies": {
@@ -217,11 +217,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/saadkamal/opensky.git"
+    "url": "git+https://github.com/lokeshlook/lookscreen.git"
   },
-  "homepage": "https://github.com/saadkamal/opensky",
+  "homepage": "https://github.com/lokeshlook/lookscreen",
   "bugs": {
-    "url": "https://github.com/saadkamal/opensky/issues"
+    "url": "https://github.com/lokeshlook/lookscreen/issues"
   },
   "engines": {
     "node": ">=22.13.0"

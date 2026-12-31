@@ -85,7 +85,7 @@ function catalog(data) {
     }
   };
 }
-test("the person's own Codex servers and instructions stay out of Opensky", async () => {
+test("the person's own Codex servers and instructions stay out of Lookscreen", async () => {
   const mcp_servers = { notes: { command: "notes" }, "with.dot": {} };
   let asked;
   const { bot } = client(
@@ -1246,7 +1246,7 @@ test("a request that ChatGPT refuses explains itself in normal words", async () 
       "offline",
       /internet connection/,
     ],
-    // Before a turn, Codex answers a question of Opensky's with these.
+    // Before a turn, Codex answers a question of Lookscreen's with these.
     [
       undefined,
       "workspace routing discovery failed",

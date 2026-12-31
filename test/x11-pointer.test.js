@@ -102,7 +102,7 @@ test("X11 tells whether the mouse is over a window or only the desktop", async (
 test("without an X server nobody knows", async () => {
   const bare = x11Bare({
     env: { DISPLAY: ":7", XAUTHORITY: join(tmpdir(), "no", "such", "file") },
-    connect: () => net.connect(join(tmpdir(), "no-such-opensky-socket")),
+    connect: () => net.connect(join(tmpdir(), "no-such-lookscreen-socket")),
   });
   assert.equal(await bare(), null);
 });

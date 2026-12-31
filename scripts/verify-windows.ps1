@@ -46,11 +46,11 @@ if (!$item.PSIsContainer) {
 $root = $item.FullName
 $required = @{}
 foreach ($name in @(
-  'Opensky.exe',
+  'Lookscreen.exe',
   'dxcompiler.dll',
   'd3dcompiler_47.dll',
   'ffmpeg.dll',
-  'Opensky_wer.dll',
+  'Lookscreen_wer.dll',
   'vk_swiftshader.dll',
   'vulkan-1.dll',
   'resources\whisper\whisper-server.exe',
@@ -58,7 +58,7 @@ foreach ($name in @(
   'resources\whisper\whisper-server-arm64.exe',
   'resources\llama\llama-server.exe',
   'resources\llama\llama-server-arm64.exe',
-  'resources\controls\opensky-controls.exe',
+  'resources\controls\lookscreen-controls.exe',
   'resources\app.asar.unpacked\node_modules\@koromix\koffi-win32-x64\win32_x64\koffi.node'
 )) {
   $required[(Join-Path $root $name)] = $true

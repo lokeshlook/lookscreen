@@ -276,9 +276,9 @@ test("a live conversation is remembered after a pause, but not after Stop", asyn
   }
 });
 
-test("Opensky's settings open by voice, and the names there never reach an AI", async () => {
+test("Lookscreen's settings open by voice, and the names there never reach an AI", async () => {
   const { say, seen, naming, listening, client } = await talk();
-  say("Opensky settings");
+  say("Lookscreen settings");
   assert.deepEqual(seen("pages"), ["main"]);
   naming(true);
   for (const text of ["Voice.", "Book a table for two"]) {

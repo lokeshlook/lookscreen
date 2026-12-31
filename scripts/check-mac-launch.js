@@ -15,8 +15,8 @@ function readId(contents) {
 
 if (process.versions.electron) {
   assert(
-    process.env.OPENSKY_SOURCE_FIXTURE &&
-      fs.realpathSync(process.env.OPENSKY_SOURCE_FIXTURE) ===
+    process.env.LOOKSCREEN_SOURCE_FIXTURE &&
+      fs.realpathSync(process.env.LOOKSCREEN_SOURCE_FIXTURE) ===
         fs.realpathSync(__dirname),
     "Use the temporary source fixture",
   );
@@ -39,7 +39,7 @@ if (process.versions.electron) {
   assert(
     process.platform === "darwin" &&
       env.GITHUB_ACTIONS === "true" &&
-      env.GITHUB_REPOSITORY === "saadkamal/opensky" &&
+      env.GITHUB_REPOSITORY === "lokeshlook/lookscreen" &&
       env.RUNNER_ENVIRONMENT === "github-hosted",
     "Use the official hosted macOS verification job",
   );
@@ -49,9 +49,9 @@ if (process.versions.electron) {
   assert.equal(readId(path.resolve(electron, "../..")), "com.github.Electron");
   assert.equal(
     readId(path.join(process.argv[2], "Contents")),
-    "app.opensky.desktop.dev",
+    "app.lookscreen.desktop.dev",
   );
-  assert.equal(build.appId, "app.opensky.desktop");
+  assert.equal(build.appId, "app.lookscreen.desktop");
   const dir = fs.mkdtempSync(path.join(env.RUNNER_TEMP, "Source fixture "));
   try {
     fs.writeFileSync(
@@ -65,7 +65,7 @@ if (process.versions.electron) {
         HOME: dir,
         TMPDIR: dir,
         PATH: "/usr/bin:/bin:/usr/sbin:/sbin",
-        OPENSKY_SOURCE_FIXTURE: dir,
+        LOOKSCREEN_SOURCE_FIXTURE: dir,
       },
       timeout: 20000,
       stdio: "ignore",

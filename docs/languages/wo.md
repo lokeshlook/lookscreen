@@ -1,50 +1,50 @@
 [← Làkk yi](README.md) · Wolof · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Opensky"></a>
+  <a href="https://lokeshlook.github.io/lookscreen/"><img src="../social.png" width="600" alt="Lookscreen"></a>
 </p>
 
-# Opensky — Porogaraam bi gën ci yi man a wuutu OpenAI Skydive te seen kóod ubbeeku
+# Lookscreen — Porogaraam bi gën ci yi man a wuutu OpenAI Skydive te seen kóod ubbeeku
 
-**Opensky ndimbal la bu AI bu ñuy jëfandikoo ci macOS, Windows ak Linux te doo fey dara.** Waxal walla nga bind ngir mu ubbi porogaraam yi, bës ci butoŋ yi te bind ci palanteer yu wuute. Jëfandikool [ChatGPT](#connections) jaarale ko ci Codex walla tànnal [Gemini Live](#connections). Boo amul internet, jëfandikool [Ollama](#local) ak [Whisper](#local).
+**Lookscreen ndimbal la bu AI bu ñuy jëfandikoo ci macOS, Windows ak Linux te doo fey dara.** Waxal walla nga bind ngir mu ubbi porogaraam yi, bës ci butoŋ yi te bind ci palanteer yu wuute. Jëfandikool [ChatGPT](#connections) jaarale ko ci Codex walla tànnal [Gemini Live](#connections). Boo amul internet, jëfandikool [Ollama](#local) ak [Whisper](#local).
 
-**[Yebbil Opensky](#download)** · [Jënd ak sa baat · 33 s](https://saadkamal.github.io/opensky/#demo) · [Tàmbali liggéey](#quick-start) · [Wuute gi nekk ci diggante Opensky ak OpenAI Skydive](#compare)
+**[Yebbil Lookscreen](#download)** · [Jënd ak sa baat · 33 s](https://lokeshlook.github.io/lookscreen/#demo) · [Tàmbali liggéey](#quick-start) · [Wuute gi nekk ci diggante Lookscreen ak OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Jënd ak sa baat · 33 s"></a>
+  <a href="https://lokeshlook.github.io/lookscreen/#demo"><img src="../demo/lookscreen.gif" width="640" alt="Jënd ak sa baat · 33 s"></a>
 </p>
 
-**“Mën nga ma won li jëndkat yi wax?”** Opensky gis na ne benn xalaat bi ci xëtu kamera bu ros bi, ci kamera bu weex bi lañu koy wax.
+**“Mën nga ma won li jëndkat yi wax?”** Lookscreen gis na ne benn xalaat bi ci xëtu kamera bu ros bi, ci kamera bu weex bi lañu koy wax.
 
-[Ndigeel yi dox ci ordinatër bi](#commands) · [Tànnal jokkoo](#connections) · [Model yi dox ci ordinatër bi](#local) · [Gaawaayu tontu](#latency) · [Njëg](#costs) · [Defar Opensky ak kóod bi](#build-from-source)
+[Ndigeel yi dox ci ordinatër bi](#commands) · [Tànnal jokkoo](#connections) · [Model yi dox ci ordinatër bi](#local) · [Gaawaayu tontu](#latency) · [Njëg](#costs) · [Defar Lookscreen ak kóod bi](#build-from-source)
 
 <a id="download"></a>
 
-## Yebbil Opensky
+## Yebbil Lookscreen
 
-[Opensky 0.9.22](https://github.com/saadkamal/opensky/releases/tag/v0.9.22) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.22/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Lookscreen 0.9.22](https://github.com/lokeshlook/lookscreen/releases/tag/v0.9.22) · [SHA-256](https://github.com/lokeshlook/lookscreen/releases/download/v0.9.22/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
-| Sistem | Yebbil Opensky | Samp |
+| Sistem | Yebbil Lookscreen | Samp |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.22 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-mac-arm64.zip) | Ubbil DMG te diri Opensky ci **Applications**. |
-| Windows · x64 · 0.9.22 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-win-x64.zip) | Tambalil `Setup.exe`. Soo tànnee ZIP, génnel dosiye bi bépp te ubbi `Opensky.exe`. |
-| Linux · x64 · 0.9.22 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.9.22/Opensky-0.9.22-linux-x64.tar.gz) | Sampal [jumtukaayi biro bi](../linux.md), génne dencukaay yi te tambali `./opensky`. Ngir tàmbali AppImage (`chmod +x Opensky-0.9.22-linux-x64.AppImage && ./Opensky-0.9.22-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.9.22 | [**DMG**](https://github.com/lokeshlook/lookscreen/releases/download/v0.9.22/Lookscreen-0.9.22-mac-arm64.dmg) · [ZIP](https://github.com/lokeshlook/lookscreen/releases/download/v0.9.22/Lookscreen-0.9.22-mac-arm64.zip) | Ubbil DMG te diri Lookscreen ci **Applications**. |
+| Windows · x64 · 0.9.22 | [**EXE**](https://github.com/lokeshlook/lookscreen/releases/download/v0.9.22/Lookscreen-0.9.22-win-x64-Setup.exe) · [ZIP](https://github.com/lokeshlook/lookscreen/releases/download/v0.9.22/Lookscreen-0.9.22-win-x64.zip) | Tambalil `Setup.exe`. Soo tànnee ZIP, génnel dosiye bi bépp te ubbi `Lookscreen.exe`. |
+| Linux · x64 · 0.9.22 | [**AppImage**](https://github.com/lokeshlook/lookscreen/releases/download/v0.9.22/Lookscreen-0.9.22-linux-x64.AppImage) · [**tar.gz**](https://github.com/lokeshlook/lookscreen/releases/download/v0.9.22/Lookscreen-0.9.22-linux-x64.tar.gz) | Sampal [jumtukaayi biro bi](../linux.md), génne dencukaay yi te tambali `./lookscreen`. Ngir tàmbali AppImage (`chmod +x Lookscreen-0.9.22-linux-x64.AppImage && ./Lookscreen-0.9.22-linux-x64.AppImage`). |
 
 Ñu xaatim nañu pake Mac ak Windows yi. Apple nangu na porogaraamu Mac ak nataalu disk bi. X11 dafay jëfandikoo `xdotool`. Ci Omarchy toppal tegtalu Hyprland ngir barr bi toog ci kaw te nga tëral gàttal yi. Hyprland soxla na benn seetu buy dox.
 
 [GNOME / Wayland](../linux.md#gnome-on-wayland)
 
-Seetal yeesal yi ci tray bi walla ci **Settings → More → Updates**. Opensky dafay jël version yu bees yi ci GitHub benn yoon bés bu nekk, te dafa leen di samp boo ko tëjee. Yaw ci sa bopp yaay yeesal `tar.gz`.
+Seetal yeesal yi ci tray bi walla ci **Settings → More → Updates**. Lookscreen dafay jël version yu bees yi ci GitHub benn yoon bés bu nekk, te dafa leen di samp boo ko tëjee. Yaw ci sa bopp yaay yeesal `tar.gz`.
 
 <a id="quick-start"></a>
 
 ## Tàmbali liggéey
 
-1. Ubbil Opensky te topp tëral gi. Dafay natt sa mikro, jàppale la nga tànn AI, te laaj ndigal yi mu soxla.
+1. Ubbil Lookscreen te topp tëral gi. Dafay natt sa mikro, jàppale la nga tànn AI, te laaj ndigal yi mu soxla.
 2. Amuloo kont? Tànnal **Decide later** te nga mottali tëral gi. Ginnaaw ga bindal `label Salaam` ci bar bi te bësal <kbd>Enter</kbd>. Benn etiket dina feeñ ab diir bu gàtt. [`open downloads`](../commands.md) dafay ubbi dosiye Downloads.
-3. Opensky dafay laaj laataa muy yónnee, jënd, far, toxal walla enregistrer dara. Bësal walla nga wax **Allow**.
+3. Lookscreen dafay laaj laataa muy yónnee, jënd, far, toxal walla enregistrer dara. Bësal walla nga wax **Allow**.
 
-<kbd>Ctrl</kbd> + <kbd>Space</kbd> · **Ask Opensky**
+<kbd>Ctrl</kbd> + <kbd>Space</kbd> · **Ask Lookscreen**
 
 Baat bi mingi ci Mac, Windows ak Linux. Foofu, li ngay wax dafay nekk mbind ci sa ordinatëer, su fekkee soppiwoo ko. Ci waxtaan wu jub, sa baat dafay dem ci AI boobu. ChatGPT itam dina la dégg ci saasi su **Turn speech into text on this computer** fayee. Xoolal **Settings → Voice** bala ngay wax. Su mikro bi fayee, ubbil **Settings → Access**.
 
@@ -71,25 +71,25 @@ Ubbil **Settings → Voice → Language**. Tànnal **Automatic** ngir soppi làk
 
 [**`open downloads` · `next tab` · `zoom in` · `a little more`**](../commands.md)
 
-Bësal **Stop** ci barr bi walla ci bérabu màndarga yi ngir taxawal séddoo laata ngay bind. <kbd>Esc</kbd> dafay taxawal liggéey su gàttal bi doxee. Bës ko beneen yoon ci benn saa ngir nëbb barr bi. Ci Hyprland, tëral [Super + Alt + Esc](../../packaging/omarchy/opensky.lua) walla tambali `opensky --stop`. Li mu jëf ba noppi du dellu ginnaaw.
+Bësal **Stop** ci barr bi walla ci bérabu màndarga yi ngir taxawal séddoo laata ngay bind. <kbd>Esc</kbd> dafay taxawal liggéey su gàttal bi doxee. Bës ko beneen yoon ci benn saa ngir nëbb barr bi. Ci Hyprland, tëral [Super + Alt + Esc](../../packaging/omarchy/lookscreen.lua) walla tambali `lookscreen --stop`. Li mu jëf ba noppi du dellu ginnaaw.
 
 ## Jënd ak sa baat
 
-Ci wideo bi Opensky gis na Instax Mini 13 bu roos ci JB Hi-Fi, ubbi xalaati jëfandikukat yi, teg kamera bi ci pañe bi ba ñu ko ko waxee. Nattu bi ci Linux ak GPT-6.3 Astra ak **Fast** jël na 73 saa. Ñu wàññi négandiku yi, dolli leeral ak misik.
+Ci wideo bi Lookscreen gis na Instax Mini 13 bu roos ci JB Hi-Fi, ubbi xalaati jëfandikukat yi, teg kamera bi ci pañe bi ba ñu ko ko waxee. Nattu bi ci Linux ak GPT-6.3 Astra ak **Fast** jël na 73 saa. Ñu wàññi négandiku yi, dolli leeral ak misik.
 
-[![Jënd ak sa baat · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Jënd ak sa baat · 33 s](../demo/shopping-preview.jpg)](https://lokeshlook.github.io/lookscreen/#demo)
 
-[**Jënd ak sa baat · 33 s**](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+[**Jënd ak sa baat · 33 s**](https://lokeshlook.github.io/lookscreen/#demo) · [MP4](https://lokeshlook.github.io/lookscreen/demo/shopping.mp4)
 
-[![3:40 · 2048 → LibreOffice → Excalidraw → nataalu biro bu bees](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![3:40 · 2048 → LibreOffice → Excalidraw → nataalu biro bu bees](../demo/stargazing-preview.jpg)](https://lokeshlook.github.io/lookscreen/#stargazing)
 
-[**3:40 · 2048 → LibreOffice → Excalidraw → nataalu biro bu bees**](https://saadkamal.github.io/opensky/#stargazing)
+[**3:40 · 2048 → LibreOffice → Excalidraw → nataalu biro bu bees**](https://lokeshlook.github.io/lookscreen/#stargazing)
 
-### Palanteeri Opensky
+### Palanteeri Lookscreen
 
-| **Ask Opensky** | **Settings** |
+| **Ask Lookscreen** | **Settings** |
 | --- | --- |
-| ![Ask Opensky](../screenshots/bar-reply.png) | ![Settings](../screenshots/settings-main.png) |
+| ![Ask Lookscreen](../screenshots/bar-reply.png) | ![Settings](../screenshots/settings-main.png) |
 | **Your AI** | **Access** |
 | ![Your AI](../screenshots/setup-ai.png) | ![Access](../screenshots/setup-access.png) |
 
@@ -97,11 +97,11 @@ Ci wideo bi Opensky gis na Instax Mini 13 bu roos ci JB Hi-Fi, ubbi xalaati jëf
 
 <a id="compare"></a>
 
-## Wuute gi nekk ci diggante Opensky ak OpenAI Skydive
+## Wuute gi nekk ci diggante Lookscreen ak OpenAI Skydive
 
-| | Opensky | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
+| | Lookscreen | [OpenAI Skydive](https://openai.com/index/meet-skydive/) |
 | --- | --- | --- |
-| Yebbil Opensky | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
+| Yebbil Lookscreen | [macOS · Windows · Linux](#download) | [ChatGPT · macOS 26+](https://learn.chatgpt.com/docs/features/skydive) |
 | Tànnal jokkoo | [ChatGPT · Gemini Live · OpenRouter](#connections) · [Ollama · Whisper](#local) | OpenAI · ChatGPT |
 | [Njëg](#costs) | $0 · [MIT](../../LICENSE) | [ChatGPT Pro · Business Premium](https://learn.chatgpt.com/docs/features/skydive) |
 
@@ -109,9 +109,9 @@ Ci wideo bi Opensky gis na Instax Mini 13 bu roos ci JB Hi-Fi, ubbi xalaati jëf
 
 **Mën naa joxe ndigal ak sama baat su internet amul?** Waaw. **Keep it on this Mac** / **this PC** — Sutura la te amul fay, ginaaw yebb 1.9 GB benn yoon. [Model yi dox ci ordinatër bi](#local)
 
-**Lan laa man a laaj Opensky?** “Won ma butoŋ bi ngay bës ngir fay mikro bi.”
+**Lan laa man a laaj Lookscreen?** “Won ma butoŋ bi ngay bës ngir fay mikro bi.”
 
-[Opensky vs. OpenAI Skydive (English)](../../README.md#opensky-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
+[Lookscreen vs. OpenAI Skydive (English)](../../README.md#lookscreen-vs-openai-skydive) · [FAQ (English)](../../README.md#frequently-asked-questions)
 
 <a id="connections"></a>
 
@@ -147,15 +147,15 @@ Ci wideo bi Opensky gis na Instax Mini 13 bu roos ci JB Hi-Fi, ubbi xalaati jëf
 ```sh
 git clone https://github.com/saadkamal/monstarx-studio.git
 cd monstarx-studio
-npm run setup:opensky -- whisper
-npm run opensky -- whisper
+npm run setup:lookscreen -- whisper
+npm run lookscreen -- whisper
 ```
 
 [Ollama](../local.md#ollama) · [MonstarX Studio](../local.md#monstarx-studio) · [Whisper](../local.md#add-voice-with-whisper)
 
 ## Sutura
 
-Gemini Live ak MiniCPM Live dañuy séddoo mikrofóŋ ak seetu bu njëkk bi doonte nga noppi. MiniCPM dafay liggéey ci ordinatër bi, te mën na bàyyi dencukaay yu ñu def ngir ab diir su daggee. **Start listening when Opensky opens** dina séddoo boo ubbee porogaraam bi. Tëjal palanteeri sutura te seet bépp jëf. Model bi mën na tànn bérab bu baaxul walla jàpp mbindu xët wi ni ndigeel.
+Gemini Live ak MiniCPM Live dañuy séddoo mikrofóŋ ak seetu bu njëkk bi doonte nga noppi. MiniCPM dafay liggéey ci ordinatër bi, te mën na bàyyi dencukaay yu ñu def ngir ab diir su daggee. **Start listening when Lookscreen opens** dina séddoo boo ubbee porogaraam bi. Tëjal palanteeri sutura te seet bépp jëf. Model bi mën na tànn bérab bu baaxul walla jàpp mbindu xët wi ni ndigeel.
 
 [SECURITY.md](../../SECURITY.md) · [Linux / Omarchy](../linux.md)
 
@@ -175,13 +175,13 @@ Ci M3 Max bu am 48 GB, Whisper bu waaj na laaj yëngal xët wi 369 ms gannaaw ba
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Opensky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[Lookscreen](https://lokeshlook.github.io/lookscreen/inside-lookscreen/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
 ## Njëg
 
-Opensky amul pey. Ndigeel ak model yi dox ci ordinatër bi amuñu peyu API. ChatGPT dafay jëfandikoo sa cér ci Codex. Njëgu USD yi dañuy lim 30 ndigeel yu 6 saa ci waxtu, benn jëf ak toppandoo ci ndigeel bu nekk, ak jokkoo bu bees ci ñetti ndigeel. Layi Gemini Live yi wuute nañu ci diiru séddoo.
+Lookscreen amul pey. Ndigeel ak model yi dox ci ordinatër bi amuñu peyu API. ChatGPT dafay jëfandikoo sa cér ci Codex. Njëgu USD yi dañuy lim 30 ndigeel yu 6 saa ci waxtu, benn jëf ak toppandoo ci ndigeel bu nekk, ak jokkoo bu bees ci ñetti ndigeel. Layi Gemini Live yi wuute nañu ci diiru séddoo.
 
 | Jokkoo | 1 h | 5 h | 8 h |
 | --- | --- | --- | --- |
@@ -196,19 +196,19 @@ Opensky amul pey. Ndigeel ak model yi dox ci ordinatër bi amuñu peyu API. Chat
 
 ## Saafara jafe-jafe
 
-Baat bi mingi ci Mac, Windows ak Linux. Foofu, li ngay wax dafay nekk mbind ci sa ordinatëer, su fekkee soppiwoo ko. Ci waxtaan wu jub, sa baat dafay dem ci AI boobu. ChatGPT itam dina la dégg ci saasi su **Turn speech into text on this computer** fayee. Xoolal **Settings → Voice** bala ngay wax. Su mikro bi fayee, ubbil **Settings → Access**. [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Baat bi mingi ci Mac, Windows ak Linux. Foofu, li ngay wax dafay nekk mbind ci sa ordinatëer, su fekkee soppiwoo ko. Ci waxtaan wu jub, sa baat dafay dem ci AI boobu. ChatGPT itam dina la dégg ci saasi su **Turn speech into text on this computer** fayee. Xoolal **Settings → Voice** bala ngay wax. Su mikro bi fayee, ubbil **Settings → Access**. [GitHub Issues](https://github.com/lokeshlook/lookscreen/issues)
 
 <a id="build-from-source"></a>
 
-## Defar Opensky ak kóod bi
+## Defar Lookscreen ak kóod bi
 
 Defar nañu porogaraam bi, nattu yi ak pake yi ci Codex ak [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra).
 
 Jëfandikool Node.js 24 ak npm. Ci Linux sampal [jumtukaayi biro bi](../linux.md) ba noppi.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
-cd opensky
+git clone https://github.com/lokeshlook/lookscreen.git
+cd lookscreen
 npm ci
 npm start
 ```
@@ -217,6 +217,6 @@ Tambalil `npm run check` ngir nattu yu soxlawul internet, `npm run smoke` ngir n
 
 ## Wall ak sañ-sañ
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/lokeshlook/lookscreen/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
-Opensky liggéey bu moom boppam la ci sañ-sañu MIT. Mën nga ko jëfandikoo, soppi walla am sa royu bopp. Soxlawul kont Opensky walla server bu sutura. Model ak sarwiisi ñeneen am nañu seen sàrt. Sañ-sañu bind 2026 Saad Kamal ak ñi jàppale ci Opensky.
+Lookscreen liggéey bu moom boppam la ci sañ-sañu MIT. Mën nga ko jëfandikoo, soppi walla am sa royu bopp. Soxlawul kont Lookscreen walla server bu sutura. Model ak sarwiisi ñeneen am nañu seen sàrt. Sañ-sañu bind 2026 lokeshlook ak ñi jàppale ci Lookscreen.
